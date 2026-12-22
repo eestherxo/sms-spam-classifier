@@ -1,0 +1,101 @@
+{
+    "evaluation_split": "test",
+    "models": {
+        "Logistic Regression": {
+            "accuracy": null,
+            "macro_f1": null,
+            "classes": {
+                "ham": {
+                    "precision": null,
+                    "recall": null,
+                    "f1": null
+                },
+                "spam": {
+                    "precision": null,
+                    "recall": null,
+                    "f1": null
+                }
+            },
+            "confusion_matrix": {
+                "labels": [
+                    "ham",
+                    "spam"
+                ],
+                "values": [
+                    [
+                        null,
+                        null
+                    ],
+                    [
+                        null,
+                        null
+                    ]
+                ]
+            }
+        },
+        "Random Forest": {
+            "accuracy": null,
+            "macro_f1": null,
+            "classes": {
+                "ham": {
+                    "precision": null,
+                    "recall": null,
+                    "f1": null
+                },
+                "spam": {
+                    "precision": null,
+                    "recall": null,
+                    "f1": null
+                }
+            },
+            "confusion_matrix": {
+                "labels": [
+                    "ham",
+                    "spam"
+                ],
+                "values": [
+                    [
+                        null,
+                        null
+                    ],
+                    [
+                        null,
+                        null
+                    ]
+                ]
+            }
+        },
+        "MLP Neural Network": {
+            "accuracy": null,
+            "macro_f1": null,
+            "classes": {
+                "ham": {
+                    "precision": null,
+                    "recall": null,
+                    "f1": null
+                },
+                "spam": {
+                    "precision": null,
+                    "recall": null,
+                    "f1": null
+                }
+            },
+            "confusion_matrix": {
+                "labels": [
+                    "ham",
+                    "spam"
+                ],
+                "values": [
+                    [
+                        null,
+                        null
+                    ],
+                    [
+                        null,
+                        null
+                    ]
+                ]
+            }
+        }
+    }
+}
