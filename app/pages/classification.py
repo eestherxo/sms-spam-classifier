@@ -102,6 +102,6 @@ if st.session_state.get("analyse_message"):
             if len(labels) == 3 and len(set(labels)) == 1:
                 st.success("All three models agree")
             elif len(labels) > 1:
-                st.warning("The models disagree or some models are unavailable")
+                st.warning("The models disagree")
             else:
                 st.info("Only one model is currently available")

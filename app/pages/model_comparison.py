@@ -49,10 +49,6 @@ else:
 
     models = results.get("models", {})
 
-    st.caption(
-        f"Evaluation dataset: {results.get('evaluation_split', 'Not specified').upper()}"
-    )
-
     available_models = {}
 
     for model_name, metrics in models.items():
@@ -99,25 +95,25 @@ else:
 
         comparison_data = pd.DataFrame(
             {
-                model_name: {
-                    "Accuracy": metrics["accuracy"],
-                    "Macro-F1": metrics["macro_f1"]
+                "Macro-F1": {
+                    model_name: metrics["macro_f1"]
+                    for model_name, metrics in available_models.items()
                 }
-                for model_name, metrics in available_models.items()
             }
-        ).T
+        )
+
+        baseline = results.get("baseline", {})
+        baseline_macro_f1 = baseline.get("macro_f1")
+        if baseline_macro_f1 is not None:
+            baseline_name = baseline.get("name", "Baseline")
+            comparison_data.loc[baseline_name, "Macro-F1"] = baseline_macro_f1
 
         st.bar_chart(
             comparison_data,
-            y=["Accuracy", "Macro-F1"],
-            y_label="Score",
+            y="Macro-F1",
+            y_label="Macro-F1",
             x_label="Model",
             height=350
-        )
-
-        st.caption(
-            "Higher scores indicate better performance\n"
-            "Macro-F1 gives equal weight to the ham and spam classes"
         )
 
         st.divider()

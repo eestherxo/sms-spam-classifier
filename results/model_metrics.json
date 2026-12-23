@@ -1,5 +1,9 @@
 {
     "evaluation_split": "test",
+    "baseline": {
+        "name": "Majority Baseline",
+        "macro_f1": 0.466
+    },
     "models": {
         "Logistic Regression": {
             "accuracy": 0.987,
