@@ -5,7 +5,7 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 RESULTS_FILE = PROJECT_ROOT / "results" / "model_metrics.json"
 
 st.title("Model Comparison")
